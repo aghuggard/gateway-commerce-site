@@ -19,6 +19,13 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Make www the only address: send the bare domain to www, keeping the page path
+[[redirects]]
+  from = "https://gateway-commerce.com/*"
+  to = "https://www.gateway-commerce.com/:splat"
+  status = 301
+  force = true
+
 # Older AI page id used "ai" in the SPA — redirect to /ai-assessment/
 [[redirects]]
   from = "/ai"
