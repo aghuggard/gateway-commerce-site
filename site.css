@@ -129,6 +129,7 @@ section{padding:4.5rem 0}
   .ways li{grid-template-columns:minmax(0,1fr);gap:.1rem}
   .posts small{display:none}
 }
-@media(max-width:410px){.brand{font-size:1.08rem;gap:.45rem}.bar .btn{padding:.4rem .75rem}.study-head{gap:1rem}.study-head img{max-width:84px}}
+@media(max-width:430px){.brand{font-size:1.15rem;gap:.5rem;white-space:normal}.brand span{width:min-content;line-height:1}.bar{gap:.5rem}}
+@media(max-width:410px){.bar .btn{padding:.4rem .75rem}.study-head{gap:1rem}.study-head img{max-width:84px}}
 @media(max-width:350px){.brand span{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
